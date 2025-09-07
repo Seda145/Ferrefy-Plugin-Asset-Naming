@@ -1,0 +1,60 @@
+{
+    "EngineVersion": "5.6.0",
+	"FileVersion": 3,
+    "Version": 1,
+    "VersionName": "1.0",
+    "FriendlyName": "Asset Naming Plugin",
+    "Description": "Asset Naming Plugin",
+    "Category": "Ferrefy",
+    "CreatedBy": "Roy Wierer (Ferrefy)",
+	"CreatedByURL": "https://github.com/Seda145?tab=repositories",
+	"DocsURL": "https://github.com/Seda145/FerrefyPluginDocumentation",
+	"SupportURL": "https://github.com/Seda145/FerrefyPluginDocumentation",
+    "CanContainContent": false,
+    "IsBetaVersion": false,
+    "IsExperimentalVersion": false,
+    "Installed": true,
+    "Modules": [
+        {
+            "Name": "AssetNamingPlugin",
+            "Type": "Editor",
+            "LoadingPhase": "Default",
+			"PlatformAllowList": [ "Win64" ],
+			"PlatformDenyList": []
+        }
+    ],
+    "Plugins": [
+        {
+            "Name": "TemplateSequence",
+            "Enabled": true
+        },
+        {
+            "Name": "AnimationSharing",
+            "Enabled": true
+        },
+        {
+            "Name": "ImgMedia",
+            "Enabled": true
+        },
+        {
+            "Name": "Niagara",
+            "Enabled": true
+        },
+        {
+            "Name": "VariantManagerContent",
+            "Enabled": true
+        },
+        {
+            "Name": "Paper2D",
+            "Enabled": true
+        },
+        {
+            "Name": "AudioSynesthesia",
+            "Enabled": true
+        },
+        {
+            "Name": "MotoSynth",
+            "Enabled": true
+        }
+    ]
+}
